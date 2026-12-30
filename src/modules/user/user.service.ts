@@ -1,0 +1,11 @@
+/**
+ * 用户服务：依赖 AppService，与 AppService 互为循环引用（见 app.service.ts 说明）。
+ */
+import { Injectable } from "mini-nestjs";
+
+@Injectable()
+export class UserService {
+  constructor() {}
+
+  aaa() {}
+}
